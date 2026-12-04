@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
+  <style>
+    body {
+      background: #fff;
+      color: #000;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 120%;
+      line-height: 1.5;
+      margin: 0;
+      padding: 0.5em;
+    }
+    .wrap {
+      width: 95%;
+      max-width: 40em;
+      margin: 0 auto;
+    }
+    a {
+      color: #000;
+      text-decoration: underline;
+    }
+    h1, h2, h3 {
+      font-weight: bold;
+      line-height: 1.3;
+      margin: 1em 0 0.5em 0;
+    }
+    h1 { font-size: 1.4em; }
+    h2 { font-size: 1.2em; }
+    p, ul, ol { margin: 0 0 1em 0; }
+    .meta { margin: 0 0 1.5em 0; }
+    .nav {
+      margin: 0 0 1.5em 0;
+      padding: 0;
+      border-top: 1px solid #000;
+      border-bottom: 1px solid #000;
+    }
+    .nav-link {
+      display: block;
+      padding: 0.8em 0.4em;
+      border-bottom: 1px solid #000;
+      text-decoration: underline;
+    }
+    .nav .nav-link:last-child { border-bottom: none; }
+    .nav-pair .nav-link {
+      display: inline-block;
+      width: 48%;
+      vertical-align: top;
+      box-sizing: border-box;
+    }
+    .section-link {
+      display: block;
+      padding: 0.8em 0.4em;
+      border-bottom: 1px solid #000;
+      text-decoration: underline;
+    }
+    .footer-nav { margin-top: 2em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    {% include nav.html %}
+    {{ content }}
+    <div class="footer-nav">
+      {% include nav.html %}
+    </div>
+  </div>
+</body>
+</html>

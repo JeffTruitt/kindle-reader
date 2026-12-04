@@ -1,0 +1,22 @@
+title: Kindle Reader
+description: Simple text-only reading site for the Kindle browser.
+url: https://jefftruitt.github.io
+baseurl: /kindle-reader
+
+timezone: America/Chicago
+future: false
+
+markdown: kramdown
+permalink: pretty
+
+# No plugins — keep within GitHub Pages defaults; do not enable feed or sitemap.
+plugins: []
+
+exclude:
+  - README.md
+  - AGENTS.md
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .git

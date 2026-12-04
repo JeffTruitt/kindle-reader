@@ -1,0 +1,17 @@
+# Add a section: one entry here + a folder with index.md (and optional archive.md).
+# Example for a daily dated section:
+# - id: daily-brief
+#   title: Daily Brief
+#   path: /daily-brief/
+#   description: Short dated notes, one new file per day.
+#
+# Example for evergreen-only reference:
+# - id: reference
+#   title: Reference
+#   path: /reference/
+#   description: Undated reference pages, alphabetical on the section index.
+
+- id: liquidity
+  title: Liquidity
+  path: /liquidity/
+  description: Sample section for liquidity notes. Delete sample articles when ready.

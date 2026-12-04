@@ -1,0 +1,67 @@
+{% comment %}
+  Shared top/bottom nav: Home | Up | Previous | Next
+  Prev/Next walk dated articles by date (ascending) or evergreen by title.
+{% endcomment %}
+{% assign show_up = false %}
+{% assign show_prev = false %}
+{% assign show_next = false %}
+{% assign up_url = "" %}
+{% assign prev_url = "" %}
+{% assign next_url = "" %}
+{% assign prev_label = "Previous" %}
+{% assign next_label = "Next" %}
+
+{% if page.layout == "article" and page.section %}
+  {% assign show_up = true %}
+  {% assign up_url = site.baseurl | append: "/" | append: page.section | append: "/" %}
+
+  {% if page.type == "dated" %}
+    {% assign siblings = site.pages | where: "section", page.section | where: "type", "dated" | sort: "date" %}
+  {% elsif page.type == "evergreen" %}
+    {% assign siblings = site.pages | where: "section", page.section | where: "type", "evergreen" | sort: "title" %}
+  {% else %}
+    {% assign siblings = "" | split: "" %}
+  {% endif %}
+
+  {% assign found_current = false %}
+  {% assign prev_candidate = false %}
+  {% for sib in siblings %}
+    {% if found_current %}
+      {% assign show_next = true %}
+      {% assign next_url = site.baseurl | append: sib.url %}
+      {% break %}
+    {% endif %}
+    {% if sib.url == page.url %}
+      {% assign found_current = true %}
+      {% if prev_candidate %}
+        {% assign show_prev = true %}
+        {% assign prev_url = site.baseurl | append: prev_candidate.url %}
+      {% endif %}
+    {% else %}
+      {% assign prev_candidate = sib %}
+    {% endif %}
+  {% endfor %}
+
+{% elsif page.layout == "section" and page.section %}
+  {% if page.archive %}
+    {% assign show_up = true %}
+    {% assign up_url = site.baseurl | append: "/" | append: page.section | append: "/" %}
+  {% endif %}
+{% endif %}
+
+<nav class="nav" aria-label="Page">
+  <a class="nav-link" href="{{ site.baseurl }}/">Home</a>
+  {% if show_up %}
+  <a class="nav-link" href="{{ up_url }}">Up</a>
+  {% endif %}
+  {% if show_prev or show_next %}
+  <div class="nav-pair">
+    {% if show_prev %}
+    <a class="nav-link" href="{{ prev_url }}">{{ prev_label }}</a>
+    {% endif %}
+    {% if show_next %}
+    <a class="nav-link" href="{{ next_url }}">{{ next_label }}</a>
+    {% endif %}
+  </div>
+  {% endif %}
+</nav>
