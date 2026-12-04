@@ -24,7 +24,7 @@ Indexes (home and section pages) are generated with Liquid. Do not hand-edit art
 
 ### Sample pages
 
-Launch includes one dated and one evergreen sample under `liquidity/`, each titled **SAMPLE - delete me**. Delete them after you verify the build on a Kindle.
+Launch includes sample articles under `liquidity/` titled **SAMPLE - delete me** (two dated for Previous/Next, one evergreen). Delete them after you verify the build on a Kindle.
 
 ### Adding a section
 
