@@ -16,7 +16,8 @@
   {% assign up_url = site.baseurl | append: "/" | append: page.section | append: "/" %}
 
   {% if page.type == "dated" %}
-    {% assign siblings = site.pages | where: "section", page.section | where: "type", "dated" | sort: "date" %}
+    {% comment %}Newest first so Latest → Next walks older articles.{% endcomment %}
+    {% assign siblings = site.pages | where: "section", page.section | where: "type", "dated" | sort: "date" | reverse %}
   {% elsif page.type == "evergreen" %}
     {% assign siblings = site.pages | where: "section", page.section | where: "type", "evergreen" | sort: "title" %}
   {% else %}
