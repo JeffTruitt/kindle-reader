@@ -15,3 +15,8 @@
   title: Liquidity
   path: /liquidity/
   description: Sample section for liquidity notes. Delete sample articles when ready.
+
+- id: daily-reports
+  title: Daily Reports
+  path: /daily-reports/
+  description: Reports that publish every weekday.
