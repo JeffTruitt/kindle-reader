@@ -31,8 +31,8 @@ Kirthika's Explorer queue hasn't moved this week: her four in-progress test-auto
 
 Dale has two items waiting on more information and Eoin has one blocked item, none updated since mid-December.
 
-There is no unassigned urgent Explorer work, but about 16 high-priority items sit untriaged in Triage, mostly QA findings from December 14 to 21 such as pages returning 404 or 403 on QA and Commercial Lending chart and table getting out of sync.
+Five urgent Explorer items are still blocked with no owner: the Console Admin pages for per-page expense hierarchy, Pledgeable Product Codes and Pipeline Stages, plus the Pledged Investments delete icon and the Instrument Detail chip timing check ([EXP-1263](https://linear.app/empyreansolutions/issue/EXP-1263), [EXP-1260](https://linear.app/empyreansolutions/issue/EXP-1260), [EXP-1257](https://linear.app/empyreansolutions/issue/EXP-1257), [EXP-1393](https://linear.app/empyreansolutions/issue/EXP-1393), [EXP-1409](https://linear.app/empyreansolutions/issue/EXP-1409)). Separately, about 16 high-priority items sit untriaged in Triage, mostly QA findings from December 14 to 21 such as pages returning 404 or 403 on QA and Commercial Lending chart and table getting out of sync.
 
 ## Cycle
 
-Explorer cycle 20 runs December 29 to January 11 with about 12 days left. Linear shows it at about 21% progress, but nothing has moved since it opened and it carries a lot of older in-progress and Needs More Info work, so the risk is mostly carried-over scope rather than new work.
+Explorer Cycle 26 runs December 29 to January 11 with about 12 days left. Linear shows it at about 21% progress, but nothing has moved since it opened and it carries a lot of older in-progress and Needs More Info work, so the risk is mostly carried-over scope rather than new work.
