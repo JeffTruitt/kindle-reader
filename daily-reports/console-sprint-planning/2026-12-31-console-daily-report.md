@@ -29,7 +29,7 @@ Christopher has the two new Triage items above, the Maturity Date column and the
 
 Dale's two Needs More Info items, red negative values in the Loan Maturities trend tables and the missing construction-definition footnote on Residential Mortgage Detail, haven't moved in two to three weeks ([EXP-1703](https://linear.app/empyreansolutions/issue/EXP-1703), [EXP-1674](https://linear.app/empyreansolutions/issue/EXP-1674)).
 
-Kirthika's 97 in-flight items, mostly QA Backlog test automation, haven't moved in at least nine days, and her ten high-priority Triage bugs from the QA runs, such as Customer Detail and Relationship Detail content returning 404 on QA, are also untouched since December 19 to 21 ([EXP-1716](https://linear.app/empyreansolutions/issue/EXP-1716), [EXP-1718](https://linear.app/empyreansolutions/issue/EXP-1718)).
+Kirthika's 97 in-flight items, mostly QA Backlog test automation, haven't moved in at least nine days, and her 13 high-priority Triage bugs from the QA runs, such as Customer Detail and Relationship Detail content returning 404 on QA, are also untouched for 9 to 12 days ([EXP-1716](https://linear.app/empyreansolutions/issue/EXP-1716), [EXP-1718](https://linear.app/empyreansolutions/issue/EXP-1718)).
 
 Eoin's design-system Tabs update has been Blocked for 19 days ([EXP-1267](https://linear.app/empyreansolutions/issue/EXP-1267)).
 
