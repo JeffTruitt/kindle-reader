@@ -2,89 +2,87 @@
 title: ILST daily summary
 section: daily-reports/ilst-sprint-planning
 type: dated
-date: 2026-12-30
-summary: Daily status of the ILST project for 2026-12-30, refreshed each weekday.
+date: 2026-12-31
+summary: Daily status of the ILST project for 2026-12-31, refreshed each weekday.
 layout: article
 ---
 
-# ILST daily summary: Wed Dec 30, 2026
+# ILST Daily Summary — Thursday, Dec 31, 2026
 
-This covers 7:28 AM CT Tue Dec 29 to 7:28 AM CT Wed Dec 30.
+## Summary
 
-## 1. Summary
+The last 24 hours (Dec 30, 7:28 AM CT to Dec 31, 7:28 AM CT) were quiet over the holiday: no ILST MVP issue was created, moved, or updated, and none of the 52 issues in the Liquidity cycle changed either. The only related activity was on ILST Platform Onboarding, where [PLTENG-2571](https://linear.app/empyreansolutions/issue/PLTENG-2571) (tf-tenant per-tenant databases) was marked Done by Ian O'Reilly late on Dec 29 and picked up two automated attachments on Dec 30. Cycle 40 runs Dec 28, 2026 to Jan 3, 2027; with New Year's Day (Fri, Jan 1) a holiday, today is the last working day of the sprint. ILST stands at 0 of 11 cycle issues done (7 In Progress, 2 In Review, 1 Ready for QA, 1 Todo). No new bugs or defects were opened.
 
-ILST MVP work on the Liquidity team was quiet. No LIQ issues were created, moved, or updated in the last 24 hours. The only real activity was on ILST Platform Onboarding. Ian O'Reilly finished [PLTENG-2571](https://linear.app/empyreansolutions/issue/PLTENG-2571/tf-tenant-tenant-sql-root-creates-per-tenant-databases-in-the-placed) (the Tenant SQL root creates per-tenant databases in the placed pool), which unblocked [PLTENG-2576](https://linear.app/empyreansolutions/issue/PLTENG-2576/tf-tenant-tf-app-plane-started-bootstrap-job-creates-per-tenant). Cycle 40 runs Dec 28 to Jan 3 and has 2 working days left: today and Dec 31. Jan 1 is New Year's Day and Jan 2 and 3 fall on the weekend. ILST MVP has 0 of its 11 sprint issues done, and no new bugs or defects were opened.
+## 2026.12 release status
 
-## 2. 2026.12 release status
+The [2026.12 release](https://linear.app/empyreansolutions/pipeline/ilst-prod-deployment/release/202612-383657918882) (ILST Prod Deployment pipeline, target Dec 31, 2026 — today, 0 days left) has 54 issues:
 
-[Release 2026.12 (ILST Prod Deployment)](https://linear.app/empyreansolutions/pipeline/ilst-prod-deployment/release/202612-383657918882) has 54 issues, the same as yesterday.
+- Done: 50 (no change)
+- In Review: 1 (no change) — [LIQ-833](https://linear.app/empyreansolutions/issue/LIQ-833)
+- Ready for QA: 1 (no change) — [LIQ-692](https://linear.app/empyreansolutions/issue/LIQ-692)
+- Canceled: 1 (no change) — [LIQ-589](https://linear.app/empyreansolutions/issue/LIQ-589)
+- Duplicate: 1 (no change) — [LIQ-799](https://linear.app/empyreansolutions/issue/LIQ-799)
 
-- Done: 50, no change
-- In Review: 1 ([LIQ-833](https://linear.app/empyreansolutions/issue/LIQ-833/ilst-open-data-platform-decisions-left-from-liq-692-schema-history)), no change
-- Ready for QA: 1 ([LIQ-692](https://linear.app/empyreansolutions/issue/LIQ-692/ilst-decisions-to-settle-with-data-platform-before-the-pilot-apply-liq)), no change
-- Canceled: 1 ([LIQ-589](https://linear.app/empyreansolutions/issue/LIQ-589/stand-up-ilst-app-connection-and-read-from-ilst-gold)), no change
-- Duplicate: 1 ([LIQ-799](https://linear.app/empyreansolutions/issue/LIQ-799/be-calc-engine-one-job-per-ilst-scenario-adr-0023)), no change
+That is 92.6% done (50 of 54), or 96% (50 of 52) if Canceled and Duplicate are excluded. The two open items are both Data Platform decision tickets owned by Joey McCarthy that haven't moved since Dec 21–22. Note that the deploy tickets [PLTENG-3833](https://linear.app/empyreansolutions/issue/PLTENG-3833) (QA) and [PLTENG-3834](https://linear.app/empyreansolutions/issue/PLTENG-3834) (prod) had their due dates moved to Jan 6, 2027 on Dec 28 (priority lowered from Urgent to High), so the release's Dec 31 target no longer matches the deploy plan. [PLTENG-3833](https://linear.app/empyreansolutions/issue/PLTENG-3833) is still Todo; I didn't see a status change on [PLTENG-3834](https://linear.app/empyreansolutions/issue/PLTENG-3834) in its recent history.
 
-The release is 93% done (50 of 54), or 96% (50 of 52) without the canceled and duplicate tickets. The Dec 31 target is 1 day away. The two deploy tickets aren't in the release's issue list and are due Jan 6: [PLTENG-3833](https://linear.app/empyreansolutions/issue/PLTENG-3833/release-1-deploy-ilst-to-qa-and-prove-an-end-to-end-project-run-there) (QA deploy, Todo) and [PLTENG-3834](https://linear.app/empyreansolutions/issue/PLTENG-3834/release-1-deploy-ilst-to-prod-and-prove-an-end-to-end-project-run) (prod deploy, In Progress). So the actual deploy will likely land after the Dec 31 target.
-
-## 3. Update per individual
-
-### Ian O'Reilly
-
-Ian closed one ILST Platform Onboarding ticket overnight, and three of his other tickets got automatic nudges for having no activity in 3+ days.
-
-- [PLTENG-2571](https://linear.app/empyreansolutions/issue/PLTENG-2571/tf-tenant-tenant-sql-root-creates-per-tenant-databases-in-the-placed): The Tenant SQL root creates per-tenant databases in the placed pool. It's Done as of 11:58 PM CT Dec 29 (**completed in period**). He moved it from Backlog to In Progress and merged tf-tenant #124 through #126 the same evening.
-- [PLTENG-2561](https://linear.app/empyreansolutions/issue/PLTENG-2561/tf-infra-tenant-catalog-in-10160-with-product-enablement-as-the-single): Tenant catalog with product enablement as the single source of truth. In Progress, **stale** (nudged Dec 29).
-- [PLTENG-3072](https://linear.app/empyreansolutions/issue/PLTENG-3072/empyrean-deployment-config-deploy-ilst-api-and-ui-to-qa): Deploy the ILST API and UI to QA. In Progress, **stale** (nudged Dec 29).
-- [PLTENG-3075](https://linear.app/empyreansolutions/issue/PLTENG-3075/empyrean-deployment-config-deploy-ilst-api-and-ui-to-prod): Deploy the ILST API and UI to prod. In Progress, **stale** (nudged Dec 29).
-- [PLTENG-3833](https://linear.app/empyreansolutions/issue/PLTENG-3833/release-1-deploy-ilst-to-qa-and-prove-an-end-to-end-project-run-there): Release 1 deploy to QA, proving an end-to-end project run. Todo, High, due Jan 6. No update since Dec 28.
-- [PLTENG-3834](https://linear.app/empyreansolutions/issue/PLTENG-3834/release-1-deploy-ilst-to-prod-and-prove-an-end-to-end-project-run): Release 1 deploy to prod, proving an end-to-end project run. In Progress, High, due Jan 6. No update since Dec 28.
+## Update per individual
 
 ### Bryan Cliffe
 
-Bryan had no Linear activity in the period. He has 6 of the 11 ILST sprint issues.
+No ILST activity in the period. His last updates were on Dec 28.
 
-- [LIQ-523](https://linear.app/empyreansolutions/issue/LIQ-523/connect-ilst-to-the-liquidity-snowflake-share-and-read-cp-via-an-ilst): Connect ILST to the liquidity Snowflake share and read CP through an ILST gold view. In Progress, High.
-- [LIQ-573](https://linear.app/empyreansolutions/issue/LIQ-573/calc-engine-contract-for-ilst-what-ilst-sends-and-expects-back-built): Calc engine contract for ILST, covering what ILST sends and gets back. In Progress, High.
-- [LIQ-588](https://linear.app/empyreansolutions/issue/LIQ-588/build-ilst-gold-pipeline-from-share): Build the ILST gold pipeline from the share. Todo, High.
-- [LIQ-699](https://linear.app/empyreansolutions/issue/LIQ-699/ilst-run-one-production-sized-sp-run-job-finish-and-profile-it-and): Run one production-sized SP_RUN_JOB and profile it. In Progress.
-- [LIQ-685](https://linear.app/empyreansolutions/issue/LIQ-685/snowflake-ci-run-the-engine-parity-slow-tests-on-prs-that-change-run): Snowflake CI runs the engine parity tests on PRs that change run-engine SQL. In Progress, **stale** (no update since Dec 10).
-- [LIQ-680](https://linear.app/empyreansolutions/issue/LIQ-680/snowflake-ci-run-the-integration-job-in-parallel-pytest-xdist-and-tier): Snowflake CI runs the integration job in parallel and tiers the slow engine tests. In Review, **stale** (no update since Dec 10).
+- [LIQ-523](https://linear.app/empyreansolutions/issue/LIQ-523) — Connect ILST to the liquidity Snowflake share and read CP via an ILST gold view — In Progress (no update since Dec 28)
+- [LIQ-573](https://linear.app/empyreansolutions/issue/LIQ-573) — Calc engine contract for ILST (what ILST sends and expects back) — In Progress (no update since Dec 28)
+- [LIQ-699](https://linear.app/empyreansolutions/issue/LIQ-699) — Run one production-sized SP_RUN_JOB and profile it — In Progress (no update since Dec 28)
+- [LIQ-588](https://linear.app/empyreansolutions/issue/LIQ-588) — Build ILST gold pipeline from share — Todo (no update since Dec 28; not started)
+- [LIQ-685](https://linear.app/empyreansolutions/issue/LIQ-685) — Snowflake CI: run engine parity tests on PRs that change run-engine SQL — In Progress (stale, last update Dec 10)
+- [LIQ-680](https://linear.app/empyreansolutions/issue/LIQ-680) — Snowflake CI: parallel integration job and tiered slow engine tests — In Review (stale, last update Dec 10)
 
 ### Joey McCarthy
 
-Joey had no Linear activity in the period.
+No ILST activity in the period.
 
-- [LIQ-692](https://linear.app/empyreansolutions/issue/LIQ-692/ilst-decisions-to-settle-with-data-platform-before-the-pilot-apply-liq): Decisions to settle with Data Platform before the pilot apply. Ready for QA, **stale** (no update since Dec 21).
-- [LIQ-833](https://linear.app/empyreansolutions/issue/LIQ-833/ilst-open-data-platform-decisions-left-from-liq-692-schema-history): Data Platform decisions still open after LIQ-692. In Review, **stale** (no update since Dec 22).
-- [LIQ-550](https://linear.app/empyreansolutions/issue/LIQ-550/derivative-collateral-calls-market-move-and-downgrade-replaces-the-day): Derivative collateral calls for market moves and downgrades. In Progress, Medium, **stale** (no update since Dec 16).
-- [LIQ-590](https://linear.app/empyreansolutions/issue/LIQ-590/enable-loading-via-into-ilst-via-excel-ingest-for-localdev-testing): Excel ingest into ILST for local and dev testing. In Progress, High, **stale** (no update since Dec 12).
+- [LIQ-692](https://linear.app/empyreansolutions/issue/LIQ-692) — Decisions to settle with Data Platform before the pilot apply — Ready for QA (stale, last update Dec 21; in 2026.12 release)
+- [LIQ-833](https://linear.app/empyreansolutions/issue/LIQ-833) — Open Data Platform decisions left from LIQ-692 — In Review (stale, last update Dec 22; in 2026.12 release)
+- [LIQ-590](https://linear.app/empyreansolutions/issue/LIQ-590) — Enable loading into ILST via Excel ingest for local/dev testing — In Progress (stale, last update Dec 12)
+- [LIQ-550](https://linear.app/empyreansolutions/issue/LIQ-550) — Derivative collateral calls: market move and downgrade — In Progress (stale, last update Dec 16)
 
 ### Darragh Madden
 
-Darragh had no Linear activity in the period.
+No ILST activity in the period.
 
-- [LIQ-775](https://linear.app/empyreansolutions/issue/LIQ-775/projects-create-and-pin-tests): Tests for creating and pinning projects. In Progress, High, **stale** (no update since Dec 18).
+- [LIQ-775](https://linear.app/empyreansolutions/issue/LIQ-775) — Projects create and pin tests — In Progress (stale, last update Dec 18)
+
+### Ian O'Reilly (ILST Platform Onboarding)
+
+His tf-tenant work finished just before the period; no ILST MVP items in the sprint.
+
+- [PLTENG-2571](https://linear.app/empyreansolutions/issue/PLTENG-2571) — Tenant SQL root creates per-tenant databases in the placed pool — Done (completed Dec 29, 11:58 PM CT; it unblocked PLTENG-2576, PLTENG-3970, PLTENG-4061, and PLTENG-4062)
+- [PLTENG-3833](https://linear.app/empyreansolutions/issue/PLTENG-3833) — ILST QA deploy — Todo, due Jan 6, 2027
+- [PLTENG-3834](https://linear.app/empyreansolutions/issue/PLTENG-3834) — ILST prod deploy — due Jan 6, 2027
 
 ### Unassigned
 
-No ILST sprint items are unassigned. On ILST Platform Onboarding, [PLTENG-2576](https://linear.app/empyreansolutions/issue/PLTENG-2576/tf-tenant-tf-app-plane-started-bootstrap-job-creates-per-tenant) (a bootstrap job creates per-tenant contained users) is now unblocked but still in Backlog with no owner. ILST Data Adapter had no activity. Cycle 40 also has 41 issues outside ILST, mostly Security Findings and FR2052a, and none of them changed in the period.
+There are no unassigned ILST items in Cycle 40. (The ILST MVP project has 33 open unassigned issues outside the sprint.)
 
-## 4. New bugs opened
+Non-ILST cycle noise: the other 41 cycle issues (Security Findings 17, FR2052a Thin Slice 13, FR2052a MVP 5, regulatory engine 3, 2052a UI 1, no project 2) also had no updates in the period.
 
-There were none. No issues were created on the Liquidity team in the period, and no ILST project got a new issue that looks like a defect.
+## New bugs opened
 
-## 5. What moved to QA
+None. No issues were created on the Liquidity team in the period, and none of the three ILST projects had new issues.
 
-Nothing moved into Ready for QA or QA testing in the period. [LIQ-692](https://linear.app/empyreansolutions/issue/LIQ-692/ilst-decisions-to-settle-with-data-platform-before-the-pilot-apply-liq) (Joey McCarthy) is still the only ILST item in Ready for QA, where it has sat since Dec 21. Nothing is in QA testing.
+## What moved to QA
 
-## 6. Action items for Jeff
+Nothing moved into Ready for QA or QA testing in the period. Currently sitting in QA states:
 
-These are recommendations only. Nothing was changed in Linear.
+- [LIQ-692](https://linear.app/empyreansolutions/issue/LIQ-692) — Data Platform decisions before the pilot apply — Joey McCarthy — Ready for QA (last updated Dec 21)
 
-1. **Settle the release date.** [Release 2026.12](https://linear.app/empyreansolutions/pipeline/ilst-prod-deployment/release/202612-383657918882) targets Dec 31, but [PLTENG-3833](https://linear.app/empyreansolutions/issue/PLTENG-3833/release-1-deploy-ilst-to-qa-and-prove-an-end-to-end-project-run-there) and [PLTENG-3834](https://linear.app/empyreansolutions/issue/PLTENG-3834/release-1-deploy-ilst-to-prod-and-prove-an-end-to-end-project-run) are due Jan 6 and aren't in the release. Check with Ian whether to move the target to Jan 6 or add the deploy tickets to the release.
-2. **Get a status on the deploy work.** [PLTENG-3072](https://linear.app/empyreansolutions/issue/PLTENG-3072/empyrean-deployment-config-deploy-ilst-api-and-ui-to-qa) and [PLTENG-3075](https://linear.app/empyreansolutions/issue/PLTENG-3075/empyrean-deployment-config-deploy-ilst-api-and-ui-to-prod) (deploying the ILST API and UI to QA and prod) were flagged as stale. Ask Ian for an update, since they gate the release.
-3. **Close the two open release items.** Get someone to QA [LIQ-692](https://linear.app/empyreansolutions/issue/LIQ-692/ilst-decisions-to-settle-with-data-platform-before-the-pilot-apply-liq), which has been in Ready for QA for 9 days, and push [LIQ-833](https://linear.app/empyreansolutions/issue/LIQ-833/ilst-open-data-platform-decisions-left-from-liq-692-schema-history) through review after 8 days.
-4. **Plan the Cycle 40 rollover now.** With 2 working days left and 0 of 11 done, re-scope or move these stale items before they carry over: [LIQ-590](https://linear.app/empyreansolutions/issue/LIQ-590/enable-loading-via-into-ilst-via-excel-ingest-for-localdev-testing), [LIQ-685](https://linear.app/empyreansolutions/issue/LIQ-685/snowflake-ci-run-the-engine-parity-slow-tests-on-prs-that-change-run), [LIQ-680](https://linear.app/empyreansolutions/issue/LIQ-680/snowflake-ci-run-the-integration-job-in-parallel-pytest-xdist-and-tier), [LIQ-550](https://linear.app/empyreansolutions/issue/LIQ-550/derivative-collateral-calls-market-move-and-downgrade-replaces-the-day), and [LIQ-775](https://linear.app/empyreansolutions/issue/LIQ-775/projects-create-and-pin-tests).
-5. **Check on the gold pipeline.** [LIQ-588](https://linear.app/empyreansolutions/issue/LIQ-588/build-ilst-gold-pipeline-from-share) (High) is still in Todo. Ask Bryan whether it's blocked on Data Platform, and think about moving one of his 6 items to someone else.
-6. **Assign an owner to [PLTENG-2576](https://linear.app/empyreansolutions/issue/PLTENG-2576/tf-tenant-tf-app-plane-started-bootstrap-job-creates-per-tenant).** It's unblocked now that PLTENG-2571 is done.
+Nothing is in QA testing.
+
+## Action items for Jeff
+
+1. Reconcile the 2026.12 release date: the target is today (Dec 31) but [PLTENG-3833](https://linear.app/empyreansolutions/issue/PLTENG-3833) and [PLTENG-3834](https://linear.app/empyreansolutions/issue/PLTENG-3834) are now due Jan 6, 2027. Either move the [release](https://linear.app/empyreansolutions/pipeline/ilst-prod-deployment/release/202612-383657918882) target or confirm the plan with Ian O'Reilly.
+2. Close out the last two open release items: get [LIQ-692](https://linear.app/empyreansolutions/issue/LIQ-692) through QA (or mark it Done, since it's a decisions ticket) and push [LIQ-833](https://linear.app/empyreansolutions/issue/LIQ-833) out of In Review, both with Joey McCarthy.
+3. Sprint cleanup before Cycle 40 ends Jan 3: none of the 11 ILST items is done, so plan the rollover. Ask for status on the stale items [LIQ-590](https://linear.app/empyreansolutions/issue/LIQ-590), [LIQ-550](https://linear.app/empyreansolutions/issue/LIQ-550), [LIQ-685](https://linear.app/empyreansolutions/issue/LIQ-685), [LIQ-680](https://linear.app/empyreansolutions/issue/LIQ-680), and [LIQ-775](https://linear.app/empyreansolutions/issue/LIQ-775), and decide whether [LIQ-588](https://linear.app/empyreansolutions/issue/LIQ-588) (still Todo) should carry over.
+4. Bring urgent backlog into the next cycle: [LIQ-800](https://linear.app/empyreansolutions/issue/LIQ-800) [BE] and [LIQ-801](https://linear.app/empyreansolutions/issue/LIQ-801) [FE] upload position data (both Urgent, Backlog), and [LIQ-783](https://linear.app/empyreansolutions/issue/LIQ-783) decide open automation blockers (Urgent, Todo, not in a cycle).
+5. Assign owners to high-priority unassigned backlog items: [LIQ-849](https://linear.app/empyreansolutions/issue/LIQ-849), [LIQ-847](https://linear.app/empyreansolutions/issue/LIQ-847), [LIQ-843](https://linear.app/empyreansolutions/issue/LIQ-843), [LIQ-842](https://linear.app/empyreansolutions/issue/LIQ-842), and [LIQ-813](https://linear.app/empyreansolutions/issue/LIQ-813).
